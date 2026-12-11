@@ -8,19 +8,19 @@ export function getComparisonOperator(str?: string): cw.ComparisonOperator {
   switch (str.toUpperCase()) {
     case 'GREATER_THAN_OR_EQUAL_TO_THRESHOLD':
     case '>=':
-    case 'gte':
+    case 'GTE':
       return cw.ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD;
     case 'GREATER_THAN_THRESHOLD':
     case '>':
-    case 'gt':
+    case 'GT':
       return cw.ComparisonOperator.GREATER_THAN_THRESHOLD;
     case 'LESS_THAN_THRESHOLD':
     case '<':
-    case 'lt':
+    case 'LT':
       return cw.ComparisonOperator.LESS_THAN_THRESHOLD;
     case 'LESS_THAN_OR_EQUAL_TO_THRESHOLD':
     case '<=':
-    case 'lte':
+    case 'LTE':
       return cw.ComparisonOperator.LESS_THAN_OR_EQUAL_TO_THRESHOLD;
     case 'GREATER_THAN_UPPER_THRESHOLD':
       return cw.ComparisonOperator.GREATER_THAN_UPPER_THRESHOLD;
