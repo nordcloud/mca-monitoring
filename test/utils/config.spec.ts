@@ -1,4 +1,5 @@
-import test from 'ava';
+import test from 'node:test';
+import assert from 'node:assert/strict';
 
 import * as config from '../../src/utils/config';
 import { lambdaMetrics } from '../../src/stacks/nestedLambda';
@@ -180,24 +181,24 @@ custom:
 `;
 config.loadConfigString(testConfig);
 
-test('find all lambdas', t => {
+test('find all lambdas', () => {
   const all = config.configGetAll(config.ConfigLocalType.Lambda);
-  t.is(Object.keys(all).length, 2);
+  assert.equal(Object.keys(all).length, 2);
 });
 
-test('find only enabled lambdas', t => {
+test('find only enabled lambdas', () => {
   const enabled = config.configGetAllEnabled(config.ConfigLocalType.Lambda, lambdaMetrics);
-  t.is(Object.keys(enabled).length, 1);
+  assert.equal(Object.keys(enabled).length, 1);
 });
 
-test('get resource count map', t => {
+test('get resource count map', () => {
   const res = config.getResourceCountMap(config.ConfigLocalType.Lambda, lambdaMetrics);
-  t.is(res['lambda-1'][0], 1);
-  t.not(res['lambda-1'][1]['Errors'], undefined);
+  assert.equal(res['lambda-1'][0], 1);
+  assert.notEqual(res['lambda-1'][1]['Errors'], undefined);
 });
 
-test('chuck by stack limit', t => {
+test('chuck by stack limit', () => {
   const res = config.chunkByStackLimit(config.ConfigLocalType.Lambda, lambdaMetrics);
-  t.is(res.length, 1);
-  t.not(res[0]['lambda-1'], undefined);
+  assert.equal(res.length, 1);
+  assert.notEqual(res[0]['lambda-1'], undefined);
 });
