@@ -57,7 +57,6 @@ export const snsToSlackHandler = async (event: SNSEvent): Promise<void> => {
   const postData: SlackHookPostData = {
     username: 'AWS CloudWatch Warning',
     text: `*${subject}*`,
-    // eslint-disable-next-line @typescript-eslint/camelcase
     icon_emoji: ':aws:',
     attachments: [
       {

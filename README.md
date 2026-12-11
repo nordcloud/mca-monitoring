@@ -14,7 +14,7 @@ Commits should use [Conventional Commits format](https://www.conventionalcommits
 
 ## Release
 
-`mca-monitoring` uses standard-version to make the version bump, add tags and update the CHANGELOG automatically based on conventional commit messages.
+`mca-monitoring` uses commit-and-tag-version to make the version bump, add tags and update the CHANGELOG automatically based on conventional commit messages.
 
 Follow these steps to create a new release:
 

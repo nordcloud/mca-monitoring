@@ -18,13 +18,13 @@
     "dist/**/*"
   ],
   "scripts": {
-    "lint": "eslint . --ext ts",
-    "lint:fix": "eslint . --ext ts --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "test": "ava --verbose --timeout=2m",
     "build": "tsc --build ./tsconfig.json",
     "docs": "typedoc --out docs --target es6 --theme minimal --mode file src",
     "start": "tsc --watch",
-    "release": "standard-version",
+    "release": "commit-and-tag-version",
     "prepare": "npm run build"
   },
   "commitlint": {
@@ -33,55 +33,40 @@
     ]
   },
   "dependencies": {
-    "deepmerge": "^4.2.2",
-    "js-yaml": "^3.14.1",
-    "aws-cdk-lib": "^2.0.0",
     "@aws-cdk/aws-codestar-alpha": "2.0.0-alpha.1",
-    "constructs": "^10.0.0"
+    "aws-cdk-lib": "^2.0.0",
+    "constructs": "^10.0.0",
+    "deepmerge": "^4.2.2",
+    "js-yaml": "^3.14.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^9.1.2",
     "@commitlint/config-conventional": "^7.6.0",
+    "@eslint/js": "^9.39.5",
     "@types/aws-lambda": "^8.10.97",
     "@types/js-yaml": "^3.12.7",
-    "@types/node": "^12.20.52",
+    "@types/node": "^20.19.43",
     "@types/node-fetch": "^2.6.1",
-    "@typescript-eslint/eslint-plugin": "^2.34.0",
-    "@typescript-eslint/parser": "^2.34.0",
     "ava": "^4.3.1",
     "aws-cdk-lib": "^2.0.0",
+    "commit-and-tag-version": "^13.6.0",
     "constructs": "^10.0.0",
     "coveralls": "^3.1.1",
     "esbuild": "^0.14.39",
-    "eslint": "^7.16.0",
-    "eslint-plugin-import": "^2.26.0",
+    "eslint": "^9.39.5",
     "node-fetch": "^2.6.7",
     "semantic-release": "^19.0.3",
-    "standard-version": "^9.5.0",
-    "ts-node": "^8.10.2",
+    "ts-node": "^10.9.2",
     "tsconfig-paths": "^3.14.1",
-    "typedoc": "^0.22.15",
-    "typescript": "^3.9.10"
+    "typedoc": "^0.28.20",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
     "aws-cdk-lib": "^2.0.0",
     "constructs": "^10.0.0",
     "esbuild": "^0.14.39",
     "node-fetch": "^2.6.7"
-  },
-  "eslintConfig": {
-    "parser": "@typescript-eslint/parser",
-    "plugins": [
-      "@typescript-eslint"
-    ],
-    "extends": [
-      "eslint:recommended",
-      "plugin:@typescript-eslint/eslint-recommended",
-      "plugin:@typescript-eslint/recommended"
-    ],
-    "rules": {
-      "@typescript-eslint/ban-ts-ignore": "off"
-    }
   },
   "ava": {
     "extensions": [
