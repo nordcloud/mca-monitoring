@@ -33,24 +33,19 @@
     ]
   },
   "dependencies": {
-    "@aws-cdk/aws-codestar-alpha": "2.0.0-alpha.1",
-    "aws-cdk-lib": "^2.0.0",
-    "constructs": "^10.0.0",
     "deepmerge": "^4.2.2",
     "js-yaml": "^3.14.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^9.1.2",
-    "@commitlint/config-conventional": "^7.6.0",
     "@eslint/js": "^9.39.5",
     "@types/aws-lambda": "^8.10.97",
     "@types/js-yaml": "^3.12.7",
     "@types/node": "^20.19.43",
     "@types/node-fetch": "^2.6.1",
     "ava": "^4.3.1",
-    "aws-cdk-lib": "^2.0.0",
+    "aws-cdk-lib": "^2.278.0",
     "commit-and-tag-version": "^13.6.0",
-    "constructs": "^10.0.0",
+    "constructs": "^10.8.1",
     "coveralls": "^3.1.1",
     "esbuild": "^0.14.39",
     "eslint": "^9.39.5",
@@ -63,7 +58,7 @@
     "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
-    "aws-cdk-lib": "^2.0.0",
+    "aws-cdk-lib": "^2.185.0",
     "constructs": "^10.0.0",
     "esbuild": "^0.14.39",
     "node-fetch": "^2.6.7"
