@@ -1,5 +1,3 @@
-// Ignored due to issue with building postinstall
-// @ts-ignore
 import * as fs from 'fs';
 import * as yaml from 'js-yaml';
 import deepMerge from 'deepmerge';
@@ -350,7 +348,7 @@ export function configGetAllDefaults<T extends ConfigMetricAlarms = ConfigMetric
 /**
  * Get default configs from config file
  */
-export function configGetDefault<T extends ConfigMetricAlarms = ConfigMetricAlarms>(
+export function configGetDefault<T extends ConfigMetricAlarm = ConfigMetricAlarm>(
   configType: ConfigDefaultType,
   metricName: string,
 ): T | undefined {
