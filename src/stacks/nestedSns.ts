@@ -74,7 +74,7 @@ export class NestedSNSStack extends NestedStack {
 
         if (slackWebhook) {
           const handler = new nodejsLambda.NodejsFunction(this, `SnsToSlackHandler-${key}`, {
-            runtime: lambda.Runtime.NODEJS_12_X,
+            runtime: lambda.Runtime.NODEJS_22_X,
             bundling: {
               esbuildVersion: 'v0',
             },
