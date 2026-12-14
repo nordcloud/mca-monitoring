@@ -47,7 +47,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "node-fetch": "^2.7.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typedoc": "^0.28.20",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.75.0"
